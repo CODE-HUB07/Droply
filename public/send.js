@@ -122,7 +122,7 @@ SendButton.addEventListener("click", async () => {
                         // Keep your GitHub token private.
                         // Replace this placeholder only with a secure
                         // authentication implementation.
-                        "Authorization": "token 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",
+                        "Authorization": "token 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",
                         "Content-Type": "application/json",
                     },
 
