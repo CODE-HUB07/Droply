@@ -84,7 +84,7 @@ SendButton.addEventListener("click", async () => {
             {
                 method: "PUT",
                 headers: {
-                    "Authorization": "token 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", // 🚨 unsafe in frontend
+                    "Authorization": "token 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", // 🚨 unsafe in frontend
                     "Content-Type": "application/json",
                 },
                 body: JSON.stringify({
