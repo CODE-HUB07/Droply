@@ -3,7 +3,7 @@ let sharingCode = document.querySelector("#code");
 let fetchButton = document.querySelector(".fetch-btn");
 
 
-const GITHUB = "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";  
+const GITHUB = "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";  
 
 // ------------------ DOWNLOAD ------------------
 fetchButton.addEventListener("click", () => {
